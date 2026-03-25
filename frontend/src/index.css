@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* C'est ici que nous définissons ton style épuré et ta couleur principale */
+@theme {
+  --color-primary: #2563eb;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
